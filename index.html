@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/style.css">
+    <link rel="icon" type="image/png" href="/img/favicon-32x32.png">
+    <title>Contact Form</title>
+</head>
+<body>
+ <div class="box">
+
+        <h1>Contact Us</h1>
+
+  <form id="contactForm">
+
+    <div class="box1">
+       <div class="box2">
+       <label><p>First Name *</p></label>
+       <input type="text" required>
+       </div>
+
+       <div class="box2">
+       <label><p>Last Name *</p></label>
+       <input type="text" required>
+       </div>
+    </div>
+    <br>
+    <br>
+
+    <div class="box2">
+       <label><p>Email Address *</p></label>
+       <input type="email" required>
+       </div>
+
+    <div class="box6">
+       <label><p>Query Type *</p></label>
+
+
+       <div class="box3">
+        <label class="box5">
+           <input type="radio" name="query">
+           <span>General Enquiry</span>
+        </label>
+    
+        <label class="box5">
+           <input type="radio" name="query">
+            <span>Support Request</span>
+        </label>
+       </div>
+    </div>
+    <br>
+    <br>
+    <br>
+
+    <div class="box2">
+       <label><p>Message *</p></label>
+       <textarea required></textarea>
+    </div>
+<br>
+    <div class="box4">
+        <input type="checkbox" required>
+        <span>I consent to being contacted by thr team *</span>
+    </div>
+    
+
+    <button type="submit">Submit</button>
+
+  </form>
+ </div>
+    
+
+
+
+    <script src="/app.js"></script>
+</body>
+</html>

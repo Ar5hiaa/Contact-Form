@@ -1,0 +1,94 @@
+body{
+    font-family: Arial;
+    background-color: hsl(148, 38%, 91%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+.box{
+    width: 800px;
+    height: 740px;
+    background-color: hsl(0, 0%, 100%);
+    box-sizing: border-box;
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+h1{
+    margin-left: 0px;
+    margin-top: -10px;
+    margin-bottom: 45px;
+}
+.box1{
+  display: flex;
+  gap: 20px;
+}
+.box1 p{
+    margin-top: -25px;
+}
+.box2{
+   border: 1px solid hsl(186, 15%, 59%);
+   border-radius: 10px;
+   display: flex;
+   flex-direction: column;
+   margin-bottom: 15px;
+   flex: 1;
+}
+.box2 p{
+    margin-top: -35px;
+}
+input, textarea{
+    padding: 20px;
+    border: 1px;
+    border-radius: 8px;
+    margin-bottom: 0px;
+    
+}
+textarea{
+    height: 120px;
+    resize: none;
+}
+.box3{
+    display: flex;
+    gap: 15px;
+    
+}
+.box3 input{
+    margin-top: 1px;
+}
+.box5{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 17px;
+    border: 1px solid hsl(186, 15%, 59%);
+    border-radius: 10px;
+    cursor: pointer;
+}
+.box4{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+.box4 input{
+    margin-top: 1px;
+
+}
+button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #0f6b4f;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover{ 
+     background: #0c513b;
+}
+
+
